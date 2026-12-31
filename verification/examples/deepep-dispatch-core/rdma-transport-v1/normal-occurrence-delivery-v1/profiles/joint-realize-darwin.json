@@ -1,0 +1,19 @@
+{
+  "fresh": [
+    "ODJointRealize"
+  ],
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "manifest": {
+    "path": "verification/examples/deepep-dispatch-core/rdma-transport-v1/normal-occurrence-delivery-v1/sources.joint-realize-darwin.json",
+    "sha256": "3c714bd45f86673b8469938dbcfc4a8ff79ea694e60f1665043eb060aacb7f0f"
+  },
+  "negative_names": [],
+  "platform": {
+    "machine": "arm64",
+    "os": "Darwin"
+  },
+  "replay_sha256": "7e700b70c6157c2c6bac9bced93b0dbeb5423ea047f9d5451734c103e4dacc71",
+  "require_controls": false,
+  "schema": "comm-verify.lean-offline-profile.v1",
+  "target_id": "occurrence-joint-realize-darwin"
+}
